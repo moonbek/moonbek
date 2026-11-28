@@ -6,12 +6,22 @@ Software QA Automation AI Engineer
 ---
 
 ### 🔍 Experience
-- 5+ years of experience in Software Quality Assurance
-- Automation testing for Web, Mobile, API, and Cloud applications
-- Strong background in End-to-End, Regression, UAT, and Performance testing
+
+- Hands-on experience in Manual and Automated Software Testing
+- Worked on a real-world project during a QA Automation internship
+- UI Test Automation using Playwright (JavaScript) and Selenium (Python)
+- Functional and Non-functional Testing
+- Smoke, Regression, End-to-End (E2E), and Cross-browser Testing
+- REST API Testing using Postman and Swagger
+- Database Testing and Data Validation using SQL and MySQL
+- Test Plans, Test Scenarios, Test Cases, and Bug Reports
+- Page Object Model (POM) and reusable automation frameworks
+- Continuous Integration (CI) using GitHub Actions
 - Experience with AI-powered QA automation tools
-- Worked on large-scale products (Airbnb, JPMorgan Chase)
-- Solid knowledge of SDLC and Agile/Scrum methodologies
+- Test Management using Jira and Confluence
+- Solid knowledge of SDLC, STLC, Agile, and Scrum methodologies
+- UX/UI Design background with a user-focused approach to software quality
+
 
 ---
 
