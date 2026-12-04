@@ -3,6 +3,8 @@
 
 QA Automation Engineer | Using AI Tools to Improve Testing | AI Application Testing
 
+📄 [Download My Resume](https://moonbek.github.io/resume.pdf)
+
 ---
 
 ### 🔍 Experience
