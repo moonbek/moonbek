@@ -1,7 +1,7 @@
 
 ## Hi 👋 I'm Oybek Tashpulatov
 
-Software QA Automation AI Engineer
+QA Automation Engineer | Using AI Tools to Improve Testing | AI Application Testing
 
 ---
 
@@ -17,7 +17,8 @@ Software QA Automation AI Engineer
 - Test Plans, Test Scenarios, Test Cases, and Bug Reports
 - Page Object Model (POM) and reusable automation frameworks
 - Continuous Integration (CI) using GitHub Actions
-- Experience with AI-powered QA automation tools
+- Using AI Tools to Improve Testing (test case creation, debugging, and test coverage)
+- AI Application Testing (functional and negative testing of AI applications)
 - Test Management using Jira and Confluence
 - Solid knowledge of SDLC, STLC, Agile, and Scrum methodologies
 - UX/UI Design background with a user-focused approach to software quality
