@@ -11,20 +11,19 @@ QA Automation Engineer | Using AI Tools to Improve Testing | AI Application Test
 
 - Hands-on experience in Manual and Automated Software Testing
 - Worked on a real-world project during a QA Automation internship
-- UI Test Automation using Playwright (JavaScript) and Selenium (Python)
+- UI Test Automation using Playwright (JavaScript/TypeScript) and Selenium (Python)
+- Using AI Tools to Improve Testing (test case creation, debugging, and improving test coverage)
+- AI Application Testing (functional and negative testing)
 - Functional and Non-functional Testing
 - Smoke, Regression, End-to-End (E2E), and Cross-browser Testing
 - REST API Testing using Postman and Swagger
 - Database Testing and Data Validation using SQL and MySQL
-- Test Plans, Test Scenarios, Test Cases, and Bug Reports
-- Page Object Model (POM) and reusable automation frameworks
+- Page Object Model (POM) and reusable test automation frameworks
 - Continuous Integration (CI) using GitHub Actions
-- Using AI Tools to Improve Testing (test case creation, debugging, and test coverage)
-- AI Application Testing (functional and negative testing of AI applications)
-- Test Management using Jira and Confluence
-- Solid knowledge of SDLC, STLC, Agile, and Scrum methodologies
+- Test Plans, Test Scenarios, Test Cases, RTM, and Bug Reports
+- Test Management and Defect Tracking using Jira and Confluence
+- Knowledge of SDLC, STLC, Agile, and Scrum
 - UX/UI Design background with a user-focused approach to software quality
-
 
 ---
 
